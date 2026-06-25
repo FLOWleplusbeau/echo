@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+/* Echo — a Discord-style dark theme. Colors mirror Discord's current "dark"
+   appearance. Tailwind v4 turns each --color-* into utilities (bg-*, text-*…). */
+@theme {
+  --font-sans:
+    'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-rail: #1e1f22; /* far-left server rail + app background */
+  --color-sidebar: #2b2d31; /* channel / DM list + member list */
+  --color-chat: #313338; /* main message area */
+  --color-elevated: #313338; /* modals, popouts */
+  --color-input: #383a40; /* message box, search */
+  --color-hover: #35373c; /* channel hover */
+  --color-active: #404249; /* channel active */
+  --color-divider: #3f4147;
+
+  --color-blurple: #5865f2;
+  --color-blurple-hover: #4752c4;
+
+  --color-online: #23a55a;
+  --color-idle: #f0b232;
+  --color-dnd: #f23f43;
+  --color-streaming: #593695;
+
+  --color-strong: #f2f3f5; /* headers, active text */
+  --color-normal: #dbdee1; /* message body */
+  --color-muted: #949ba4; /* secondary text */
+  --color-channel: #80848e; /* idle channel name */
+  --color-link: #00a8fc;
+  --color-mention: rgba(88, 101, 242, 0.3);
+  --color-mention-text: #c9cdfb;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-rail);
+  color: var(--color-normal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#app,
+#root {
+  height: 100%;
+}
+
+/* Thin Discord-style scrollbars */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #1a1b1e transparent;
+}
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: #1a1b1e;
+  border-radius: 4px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
